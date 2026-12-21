@@ -181,6 +181,7 @@ export function AmountField({
       <div className={`well amt${error ? " bad" : ""}`}>
         <input
           id={id}
+          name="amount"
           className="num"
           inputMode="decimal"
           autoComplete="off"
@@ -336,6 +337,7 @@ export function AddressField({
           <textarea
             ref={area}
             id={id}
+            name="recipient"
             rows={1}
             autoComplete="off"
             autoCapitalize="off"
@@ -688,6 +690,19 @@ function CopyAddress({ value }: { value: string }) {
  * On the way: four stripes that fill as the transfer moves, bottom to top on phones and left to
  * right on desktop; the coin sits on the stripe in progress. `done` is how many are finished.
  */
+/**
+ * The on-the-way screen's line about leaving the page. What it says depends on how the route
+ * completes, so each form writes its own; this only keeps them looking the same as the Stellar
+ * form's "Safe to close this tab" line.
+ */
+export function LeaveLine({ children }: { children: ReactNode }) {
+  return (
+    <div className="mt-3 text-center">
+      <p className="mx-auto max-w-[20rem] text-xs leading-relaxed text-bone/35">{children}</p>
+    </div>
+  );
+}
+
 export function MovingScreen({
   title = "On the way",
   lede,

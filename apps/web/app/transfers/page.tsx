@@ -54,10 +54,10 @@ const short = (tx: string) => (tx.length > 14 ? `${tx.slice(0, 6)}...${tx.slice(
 export default async function Page({
   searchParams,
 }: {
-  searchParams?: Promise<{ tx?: string }>;
-} = {}) {
+  searchParams: Promise<{ tx?: string }>;
+}) {
   const result = recordResultFrom(await readRecordJson());
-  const params = searchParams ? await searchParams : {};
+  const params = await searchParams;
   const lookup = resolveHashLookup(result, params.tx);
   if (lookup.kind === "found") redirect(lookup.href);
   const totals = result.ok ? result.record.totals : null;
