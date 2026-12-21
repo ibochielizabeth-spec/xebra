@@ -6,6 +6,8 @@ const SAMPLE_RECORD: RecordResult = {
   ok: true,
   record: {
     updatedAt: "2026-12-17T00:00:00Z",
+    coverage: {},
+    contracts: {},
     totals: { transfers: 1, usdcSent: 10, xebraFees: 0.01, chains: 2, routes: 1 },
     transfers: [
       {
