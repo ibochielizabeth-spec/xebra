@@ -93,7 +93,7 @@ export function MyTransfers({
     if (focusIndex === null) return;
     rowRefs.current[focusIndex]?.focus();
     setFocusIndex(null);
-  }, [focusIndex, rows.length]);
+  }, [focusIndex]);
 
   // Server render and first paint: nothing read yet, so nothing claimed.
   if (all === null) return null;
