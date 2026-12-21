@@ -60,7 +60,9 @@ async function main() {
     console.error("Usage: node apps/web/scripts/demo/verify-delivery.mjs <stellar-tx-hash>");
     process.exit(1);
   }
-  const res = await fetch(`${HORIZON}/transactions/${encodeURIComponent(hash)}/operations?limit=20`);
+  const res = await fetch(
+    `${HORIZON}/transactions/${encodeURIComponent(hash)}/operations?limit=20`,
+  );
   if (!res.ok) {
     console.error(`Transaction not found on Stellar Horizon (HTTP ${res.status}).`);
     process.exit(1);

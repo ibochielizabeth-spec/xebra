@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
-import test from "node:test";
 import { xdr } from "@stellar/stellar-sdk";
+import { test } from "vitest";
 import { extractDeliveryFromOps } from "./verify-delivery.mjs";
 
 const RECIPIENT = "GAAZI4TCR3TY5OJHCTJC2A4QSY6CJWJH5IAJTGKIN2ER7LBNVKOCCWN7";
