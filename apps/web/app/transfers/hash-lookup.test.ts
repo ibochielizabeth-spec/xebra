@@ -6,13 +6,12 @@ const SAMPLE_RECORD: RecordResult = {
   ok: true,
   record: {
     updatedAt: "2026-12-17T00:00:00Z",
-    totals: { transfers: 1, usdcSent: 10, xebraFees: 0.01, chains: 2, routes: 1, bySource: {} },
+    totals: { transfers: 1, usdcSent: 10, xebraFees: 0.01, chains: 2, routes: 1 },
     transfers: [
       {
         id: "base:0xabc123",
         source: "base",
         to: "stellar",
-        domain: 27,
         proof: "contract",
         sourceTx: "0xabc123",
         sourceTxUrl: "https://basescan.org/tx/0xabc123",
